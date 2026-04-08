@@ -1,0 +1,102 @@
+# AI Employee Vault - Git Ignore
+
+# Cache and temporary files
+*.cache
+*.tmp
+*.temp
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.whatsapp_cache.json
+.gmail_cache.json
+
+# Log files
+*.log
+logs/
+*.log.*
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+secrets.json
+api_keys.txt
+credentials.json
+token.pickle
+.linkedin_credentials.json
+
+# LinkedIn data
+.linkedin_posted.txt
+.linkedin_drafts/
+
+# Chrome profile and browser data
+vault/.chrome_profile/
+.chrome_profile/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# AI Agent runtime files
+agent_state.json
+processing_lock.txt
+*.lock
+
+# Backup files
+*.bak
+*.backup
+*_backup
+backup_*/
+
+# Draft and work-in-progress
+*_draft.md
+*_wip.md
+scratch/
+drafts/
+
+# Large media files (if added later)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.zip
+*.tar.gz
+
+# Personal notes (not part of system)
+personal_notes/
+TODO_personal.md
+
+# Node modules (if automation uses Node.js)
+node_modules/
+package-lock.json
+
+# Python virtual environment
+venv/
+env/
+ENV/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Processed archives (keep originals only)
+archive_*/
+processed_*/

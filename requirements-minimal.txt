@@ -1,0 +1,20 @@
+# AI Employee System - Minimal Dependencies
+# Use this if full requirements.txt fails
+
+# REQUIRED - Core functionality
+anthropic>=0.18.0
+python-dotenv>=1.0.0
+
+# OPTIONAL - Can install later if needed
+# Uncomment if you need Gmail functionality
+# google-auth>=2.27.0
+# google-auth-oauthlib>=1.2.0
+# google-api-python-client>=2.114.0
+
+# Uncomment if you need WhatsApp functionality
+# selenium>=4.16.0
+# webdriver-manager>=4.0.1
+
+# Uncomment if you need LinkedIn functionality
+# linkedin-api>=2.2.0
+# APScheduler>=3.10.4

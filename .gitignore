@@ -1,0 +1,101 @@
+# =============================================
+# Silver AI Employee - .gitignore
+# =============================================
+
+# --- Secrets & Credentials (NEVER commit these) ---
+.env
+.env.local
+.env.*.local
+credentials.json
+token.pickle
+token.json
+*.pickle
+api_keys.txt
+secrets.json
+.linkedin_credentials.json
+client_secret*.json
+
+# --- Runtime / Cache files ---
+.gmail_cache.json
+.whatsapp_cache.json
+.linkedin_posted.txt
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pycache
+
+# --- Logs ---
+*.log
+*.log.*
+logs/
+
+# --- Selenium Chrome Profile (large browser data, not needed in repo) ---
+selenium_chrome_profile/
+
+# --- Null / junk files ---
+nul
+
+# --- OS generated ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# --- Python virtual environments ---
+venv/
+env/
+ENV/
+.venv/
+
+# --- Test output / temporary data ---
+test_data/
+
+# --- Node (if used later) ---
+node_modules/
+package-lock.json
+
+# --- Database ---
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Agent runtime state ---
+agent_state.json
+processing_lock.txt
+*.lock
+
+# --- Temp / build helper files ---
+git_output.txt
+git_status2.txt
+git_err.txt
+git_exit.txt
+git_cfg.txt
+git_commit.txt
+git_ver.txt
+git_curl.txt
+gh_token_check.txt
+gh_search.txt
+gh_search2.txt
+gh_cred.txt
+gh_credmgr.txt
+gh_credlist.txt
+gh_login.txt
+gh_token.txt
+gh_create.txt
+gh_remote.txt
+gh_push.txt

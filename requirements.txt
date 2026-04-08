@@ -1,0 +1,22 @@
+# AI Employee System - Python Dependencies
+
+# CORE REQUIRED (Install these first)
+anthropic>=0.18.0
+python-dotenv>=1.0.0
+
+# Gmail API (Optional - for Gmail watcher)
+google-auth>=2.27.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
+google-api-python-client>=2.114.0
+
+# WhatsApp Web Automation (Optional - for WhatsApp watcher)
+selenium>=4.16.0
+webdriver-manager>=4.0.1
+
+# LinkedIn Automation (Optional - for LinkedIn posting)
+linkedin-api>=2.2.0
+APScheduler>=3.10.4
+
+# Optional: For enhanced logging and monitoring
+colorlog>=6.8.0
